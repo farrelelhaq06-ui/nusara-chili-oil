@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>NUSARA — Crispy Chili Oil | Cita Rasa Nusantara</title>
   <meta
     name="description"
@@ -28,7 +28,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
 </head>
 <body>
   <!-- Reusable SVG Symbols (Icons) -->
@@ -79,13 +79,33 @@
   </header>
 
   <!-- Mobile Navigation Drawer -->
-  <div class="mobile-nav" id="mobileNav" aria-label="Menu seluler">
-    <a href="#keunggulan">Keunggulan</a>
-    <a href="#cerita">Cerita Dapur</a>
-    <a href="#saji">Cara Saji</a>
-    <a href="#produk">Paket &amp; Harga</a>
-    <a href="#faq">FAQ</a>
-    <a href="#produk" class="btn btn-gold" style="margin-top: 0.6rem;">Pesan Sekarang</a>
+  <div class="mobile-nav" id="mobileNav" aria-label="Menu seluler" aria-hidden="true">
+    <img
+      src="assets/images/nusara-logo.png"
+      alt="NUSARA Crispy Chili Oil"
+      class="mobile-nav-logo"
+    />
+    <nav class="mobile-nav-links" aria-label="Navigasi seluler">
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#cerita">Cerita Dapur</a>
+      <a href="#saji">Cara Saji</a>
+      <a href="#produk">Paket &amp; Harga</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="mobile-nav-actions">
+      <a href="#produk" class="btn btn-gold btn-block">Pesan Sekarang</a>
+      <a
+        href="#"
+        data-wa-link
+        data-wa-msg="Halo NUSARA! Saya mau tanya info produk & stok Crispy Chili Oil."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline-light btn-block"
+      >
+        <svg width="17" height="17" aria-hidden="true"><use href="#icon-wa"></use></svg>
+        Chat WhatsApp
+      </a>
+    </div>
   </div>
 
   <main>
@@ -756,7 +776,7 @@
     <span>Chat WhatsApp</span>
   </a>
 
-  <script src="js/config.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/config.js?v=2"></script>
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>

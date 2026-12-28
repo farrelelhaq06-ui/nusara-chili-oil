@@ -55,16 +55,31 @@
   handleScroll();
 
   if (navToggle && mobileNav) {
+    const iconMenu = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>`;
+    const iconClose = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>`;
+
     const toggleDrawer = (forceClose = false) => {
       const open = forceClose ? false : !mobileNav.classList.contains("is-open");
       mobileNav.classList.toggle("is-open", open);
+      mobileNav.setAttribute("aria-hidden", String(!open));
+      navToggle.classList.toggle("is-open", open);
       navToggle.setAttribute("aria-expanded", String(open));
+      navToggle.setAttribute(
+        "aria-label",
+        open ? "Tutup menu navigasi" : "Buka menu navigasi"
+      );
+      navToggle.innerHTML = open ? iconClose : iconMenu;
       document.body.style.overflow = open ? "hidden" : "";
     };
 
     navToggle.addEventListener("click", () => toggleDrawer());
     mobileNav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => toggleDrawer(true));
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && mobileNav.classList.contains("is-open")) {
+        toggleDrawer(true);
+      }
     });
   }
 
