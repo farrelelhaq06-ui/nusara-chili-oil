@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NUSARA — Crispy Chili Oil | Cita Rasa Nusantara</title>
+  <meta
+    name="description"
+    content="NUSARA Crispy Chili Oil — perpaduan pedas seimbang, bawang renyah pilihan, dan gurih alami rempah Nusantara. Dibuat segar secara small-batch tanpa pengawet."
+  />
+  <meta name="theme-color" content="#1A0F09" />
+  <link rel="icon" type="image/png" href="assets/images/nusara-logo.png" />
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:title" content="NUSARA — Crispy Chili Oil | Cita Rasa Nusantara" />
+  <meta
+    property="og:description"
+    content="Pedas • Renyah • Gurih Alami. Sentuhan rempah Nusantara yang menghidupkan setiap suapan."
+  />
+  <meta property="og:image" content="assets/images/nusara-jar-hero.jpg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Playfair+Display:ital,wght@0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Reusable SVG Symbols (Icons) -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+    <symbol id="icon-wa" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.16 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95a11.86 11.86 0 0 0-3.5-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.61-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.85-9.93 9.85zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.08 4.5.71.31 1.27.49 1.7.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </symbol>
+  </svg>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand-lockup" aria-label="Beranda NUSARA Crispy Chili Oil">
+        <img
+          src="assets/images/nusara-logo.png"
+          alt="Logo NUSARA Crispy Chili Oil"
+          class="brand-logo-img"
+        />
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="#keunggulan">Keunggulan</a></li>
+          <li><a href="#cerita">Cerita Dapur</a></li>
+          <li><a href="#saji">Cara Saji</a></li>
+          <li><a href="#produk">Paket &amp; Harga</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#produk" class="btn btn-gold btn-sm">Pesan Sekarang</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-label="Menu seluler">
+    <a href="#keunggulan">Keunggulan</a>
+    <a href="#cerita">Cerita Dapur</a>
+    <a href="#saji">Cara Saji</a>
+    <a href="#produk">Paket &amp; Harga</a>
+    <a href="#faq">FAQ</a>
+    <a href="#produk" class="btn btn-gold" style="margin-top: 0.6rem;">Pesan Sekarang</a>
+  </div>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="beranda">
+      <div class="hero-batik-overlay batik-pattern-dark" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal is-visible">
+          <div class="hero-badge">✦ Cita Rasa Nusantara • Small Batch</div>
+          <h1 class="hero-title">
+            Sentuhan Rempah yang Menghidupkan <em>Setiap Suapan.</em>
+          </h1>
+          <p class="hero-subtitle">
+            Kenalkan <strong>NUSARA Crispy Chili Oil</strong> — minyak cabai artisanal racikan dapur rumahan dengan perpaduan cabai pilihan, irisan bawang goreng renyah, dan aroma rempah asli Nusantara yang pedas seimbang serta gurih alami.
+          </p>
+
+          <div class="hero-pillars" aria-label="Tiga pilar cita rasa">
+            <span class="pillar-chip"><span class="dot"></span> Pedas Berkarakter</span>
+            <span class="pillar-chip"><span class="dot"></span> Renyah Tahan Lama</span>
+            <span class="pillar-chip"><span class="dot"></span> Gurih Alami</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#produk" class="btn btn-gold">
+              Pesan Toples Pertama
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#cerita" class="btn btn-outline-light">Kenali Cerita Kami</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>150g</strong>
+              <span>Toples kaca kedap</span>
+            </div>
+            <div class="trust-item">
+              <strong>100%</strong>
+              <span>Rempah alami tanpa pengawet</span>
+            </div>
+            <div class="trust-item">
+              <strong>3 Bulan</strong>
+              <span>Daya simpan suhu ruang</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Video Card (User's Actual NUSARA Brand Video) -->
+        <div class="hero-visual reveal is-visible">
+          <div class="video-showcase-wrap">
+            <div class="video-glow" aria-hidden="true"></div>
+            <div class="video-frame">
+              <video
+                id="heroVideo"
+                src="assets/video/nusara-hero.mp4"
+                poster="assets/images/nusara-jar-hero.jpg"
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="metadata"
+              ></video>
+              <div class="video-controls">
+                <button
+                  type="button"
+                  class="video-ctrl-btn"
+                  id="videoMuteToggle"
+                  aria-label="Nyalakan suara gamelan"
+                  title="Nyalakan / matikan suara"
+                >
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                </button>
+                <button
+                  type="button"
+                  class="video-ctrl-btn"
+                  id="videoPlayToggle"
+                  aria-label="Jeda video"
+                  title="Putar / jeda video"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="video-floating-tag">
+              <div class="tag-icon">✦</div>
+              <div>
+                <strong>Batch Segar Mingguan</strong>
+                <span>Dapur NUSARA • 150g</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage Marquee Strip -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Pedas Menggoda <em class="sep">✦</em> Renyah Bawang Pilihan <em class="sep">✦</em> Gurih Alami Tanpa Pengawet <em class="sep">✦</em> 100% Rempah Nusantara <em class="sep">✦</em> Small Batch Homemade <em class="sep">✦</em></span>
+        <span>Pedas Menggoda <em class="sep">✦</em> Renyah Bawang Pilihan <em class="sep">✦</em> Gurih Alami Tanpa Pengawet <em class="sep">✦</em> 100% Rempah Nusantara <em class="sep">✦</em> Small Batch Homemade <em class="sep">✦</em></span>
+      </div>
+    </div>
+
+    <!-- ==================== KEUNGGULAN ==================== -->
+    <section class="section section--cream" id="keunggulan">
+      <div class="container features-layout">
+        <div class="features-media reveal">
+          <div class="media-frame" style="aspect-ratio: 4 / 3.25;">
+            <img
+              src="assets/images/rempah-nusantara.jpg"
+              alt="Racikan rempah asli Nusantara: cabai merah, rawit, bawang putih, bawang merah, lada, dan daun salam di atas meja kayu jati dengan cobek batu"
+              loading="lazy"
+            />
+            <div class="media-caption-card">
+              <div>
+                <strong>Rempah Utuh, Bukan Bubuk Instan</strong>
+                <span>Cabai keriting, rawit, bawang pilihan, lada &amp; daun salam segar.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow eyebrow--left">Mengapa NUSARA</span>
+          <h2 class="section-heading">
+            Diracik Jujur dari <em>Rempah Asli</em> Bumi Nusantara.
+          </h2>
+          <p class="section-lead">
+            Kami percaya chili oil yang enak tidak perlu menyiksa lidah. Kuncinya ada pada keseimbangan aroma, tekstur renyah yang awet, dan rasa gurih yang menyatu dengan masakan rumahan Indonesia.
+          </p>
+
+          <div class="pillar-list">
+            <article class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+              </div>
+              <div>
+                <h3>Pedas yang Berkarakter</h3>
+                <p>Kombinasi cabai merah keriting &amp; rawit pilihan menghasilkan hangat yang elegan — nikmat di lidah tanpa menutupi rasa asli makanan Anda.</p>
+              </div>
+            </article>
+
+            <article class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div>
+                <h3>Renyah di Setiap Sendok</h3>
+                <p>Irisan tipis bawang putih &amp; bawang merah digoreng perlahan di suhu terkontrol agar tetap keemasan, harum, dan garing bahkan setelah direndam minyak.</p>
+              </div>
+            </article>
+
+            <article class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h3>Gurih Alami &amp; Aman Dikonsumsi</h3>
+                <p>100% halal, dibuat tanpa pengawet buatan maupun pewarna sintetis. Dikemas dalam toples kaca kedap udara agar mutu dan aromanya terjaga.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="batik-border-strip" aria-hidden="true"></div>
+
+    <!-- ==================== CERITA DAPUR (PERSONAL BRANDING) ==================== -->
+    <section class="section section--linen" id="cerita">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-media-wrap reveal">
+            <div class="story-arch-frame">
+              <img
+                src="assets/images/dapur-artisan.jpg"
+                alt="Proses pembuatan NUSARA Crispy Chili Oil secara small batch di wajan besi dengan sendok kayu"
+                loading="lazy"
+              />
+            </div>
+            <div class="story-quote-card">
+              <blockquote>
+                “Rasa terbaik tidak pernah lahir dari jalan pintas — melainkan dari kesabaran, api kecil, dan kejujuran bahan.”
+              </blockquote>
+              <cite>— Filosofi Dapur NUSARA</cite>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <span class="eyebrow eyebrow--left">Cerita di Balik Dapur</span>
+            <h2 class="section-heading">
+              Bermula dari Meja Makan Keluarga, Kini Hadir untuk <em>Meja Anda.</em>
+            </h2>
+            <div class="story-body">
+              <p>
+                <strong>NUSARA</strong> lahir dari kecintaan sederhana terhadap sensasi pedas-renyah yang selalu bikin makan siang di rumah terasa lebih hangat. Setelah puluhan percobaan menakar suhu minyak, ketebalan irisan bawang, serta perpaduan rempah lokal Indonesia, terciptalah resep yang kini menjadi identitas kami.
+              </p>
+              <p>
+                Setiap batch dimasak dalam jumlah kecil agar aroma rempahnya segar, warnanya merah rubi alami, dan kerenyahan bawangnya tetap konsisten sampai suapan terakhir. Bagi saya, setiap toples NUSARA adalah bentuk perkenalan personal dari dapur saya menuju rumah Anda.
+              </p>
+            </div>
+
+            <div class="founder-signature">
+              <div class="founder-info">
+                <strong data-founder-name>Raka Pratama</strong>
+                <span data-founder-role>Peracik &amp; Pendiri NUSARA</span>
+              </div>
+              <a href="#" data-instagram target="_blank" rel="noopener noreferrer" class="founder-social">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                Ikuti Perjalanan Kami
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Step Craftsmanship Process -->
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <div class="process-num">01</div>
+            <h3>Seleksi &amp; Rajang Segar</h3>
+            <p>Cabai merah keriting, rawit, bawang putih, dan rempah kering disortir manual setiap kali produksi agar tak ada bahan layu atau tengik.</p>
+          </article>
+          <article class="process-card reveal">
+            <div class="process-num">02</div>
+            <h3>Infusi Api Kecil</h3>
+            <p>Minyak dipanaskan perlahan bersama rempah aromatik untuk mengeluarkan sari rasa dalam, lalu dituang ke racikan cabai dan bawang keemasan.</p>
+          </article>
+          <article class="process-card reveal">
+            <div class="process-num">03</div>
+            <h3>Kemas Higienis &amp; Segel</h3>
+            <p>Setelah suhu stabil, crispy chili oil langsung dimasukkan ke toples kaca steril, disegel rapat, dan siap dikirim segar dari <span data-city>Yogyakarta, Indonesia</span>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INSPIRASI CARA SAJI ==================== -->
+    <section class="section section--cream" id="saji">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Inspirasi Cara Saji</span>
+          <h2 class="section-heading">
+            Satu Toples, <em>Beragam Kelezatan</em> Harian.
+          </h2>
+          <p class="section-lead">
+            Dari menu sarapan sederhana sampai jamuan malam hangat, cukup satu sendok NUSARA untuk menaikkan rasa hidangan seketika.
+          </p>
+          <div class="ornament-divider" aria-hidden="true"><span></span>◈<span></span></div>
+        </div>
+
+        <div class="serving-grid">
+          <article class="serving-card reveal">
+            <div class="serving-img">
+              <img
+                src="assets/images/saji-mie.jpg"
+                alt="Semangkuk mie hangat dengan siraman NUSARA Crispy Chili Oil, daun bawang, dan pangsit goreng"
+                loading="lazy"
+              />
+              <span class="serving-tag">Favorit #1</span>
+            </div>
+            <div class="serving-content">
+              <h3>Mie Hangat &amp; Bakmi</h3>
+              <p>Aduk rata di atas mie ayam, mie goreng nyemek, atau mie kuah panas. Minyak rempahnya menyelimuti setiap helai mie dengan sempurna.</p>
+            </div>
+          </article>
+
+          <article class="serving-card reveal">
+            <div class="serving-img">
+              <img
+                src="assets/images/saji-dimsum.jpg"
+                alt="Pangsit goreng dan dimsum hangat dalam klakat bambu disiram crispy chili oil"
+                loading="lazy"
+              />
+              <span class="serving-tag">Teman Ngemil</span>
+            </div>
+            <div class="serving-content">
+              <h3>Dimsum &amp; Pangsit Goreng</h3>
+              <p>Jadikan cocolan atau siraman di atas siomay, gyoza, dan pangsit renyah. Sensasi hangat, wangi bawang, dan krispi bikin susah berhenti.</p>
+            </div>
+          </article>
+
+          <article class="serving-card reveal">
+            <div class="serving-img">
+              <img
+                src="assets/images/saji-nasi-telur.jpg"
+                alt="Nasi putih hangat dengan telur ceplok setengah matang dan topping crispy chili oil Nusantara"
+                loading="lazy"
+              />
+              <span class="serving-tag">Praktis &amp; Nagih</span>
+            </div>
+            <div class="serving-content">
+              <h3>Nasi Putih &amp; Telur Ceplok</h3>
+              <p>Penyelamat lapar paling nikmat! Cukup nasi mengepul, telur ceplok pinggir garing, dan satu sendok penuh NUSARA — sederhana tapi luar biasa.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Takaran / Spice Guide -->
+        <div class="dose-guide reveal">
+          <div>
+            <span class="eyebrow eyebrow--gold eyebrow--left">Panduan Takaran</span>
+            <h3 style="font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.2; color: #FFF8EE;">
+              Sesuaikan Level Pedas Sesuai Selera Anda
+            </h3>
+            <div class="dose-tabs" role="tablist" aria-label="Pilih takaran kepedasan">
+              <button type="button" class="dose-tab" data-dose="ringan" role="tab">½ sdt • Ringan</button>
+              <button type="button" class="dose-tab is-active" data-dose="pas" role="tab">1 sdt • Pas</button>
+              <button type="button" class="dose-tab" data-dose="nampol" role="tab">1 sdm+ • Nampol</button>
+            </div>
+          </div>
+
+          <div class="dose-panel" aria-live="polite">
+            <div class="dose-heat" id="doseLevel">Favorit Nusantara • 1 sdt</div>
+            <h4 id="doseTitle">Pedas Seimbang, Gurih Menggoda</h4>
+            <p id="doseDesc">
+              Takaran ideal untuk mie hangat, nasi putih + telur ceplok, atau tumisan. Hangat cabai bertemu gurih bawang goreng yang nagih di setiap suapan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="batik-border-strip" aria-hidden="true"></div>
+
+    <!-- ==================== PRODUK & PEMESANAN ==================== -->
+    <section class="section section--dark batik-pattern-dark" id="produk">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow eyebrow--gold">Koleksi Produk</span>
+          <h2 class="section-heading section-heading--light">
+            Pilih Paket <em>NUSARA</em> untuk Meja Makan Anda
+          </h2>
+          <p class="section-lead section-lead--light">
+            Tersedia satuan untuk perkenalan, paket hemat harian, hingga hampers bernuansa batik untuk bingkisan orang tersayang.
+          </p>
+        </div>
+
+        <!-- Product Feature Banner -->
+        <div class="product-hero-banner reveal">
+          <div class="product-banner-img">
+            <img
+              src="assets/images/nusara-jar-hero.jpg"
+              alt="Toples kaca NUSARA Crispy Chili Oil dengan sendok kayu dan semangkuk mie hangat di atas alas anyaman bambu"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-banner-copy">
+            <span class="eyebrow eyebrow--gold eyebrow--left">Edisi Signature</span>
+            <h3 style="font-family: var(--font-display); font-size: clamp(1.65rem, 2.8vw, 2.2rem); color: #FFF8EE; line-height: 1.2;">
+              NUSARA Crispy Chili Oil — Original Rempah
+            </h3>
+            <p style="margin-top: 0.75rem; color: var(--text-light-muted); font-size: 0.96rem;">
+              Isi padat berlimpah bawang goreng keemasan dan serpihan cabai pilihan — bukan sekadar minyak kosong. Aduk sebelum dituang agar kerenyahan terbagi merata.
+            </p>
+            <div class="product-specs">
+              <div class="spec-item">
+                <span>Berat Bersih</span>
+                <strong>150g / Toples Kaca</strong>
+              </div>
+              <div class="spec-item">
+                <span>Profil Rasa</span>
+                <strong>Pedas • Renyah • Gurih</strong>
+              </div>
+              <div class="spec-item">
+                <span>Daya Simpan</span>
+                <strong>3 Bulan (Suhu Ruang)</strong>
+              </div>
+              <div class="spec-item">
+                <span>Pengiriman</span>
+                <strong>Seluruh Indonesia</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Pricing Cards rendered by js/main.js from js/config.js -->
+        <div class="pricing-grid" id="pricingGrid"></div>
+
+        <p class="pricing-note">
+          ✦ Pembelian partai besar, acara keluarga, atau kolaborasi hampers perusahaan? Hubungi kami langsung via WhatsApp untuk penawaran khusus.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONI ==================== -->
+    <section class="section section--cream" id="testimoni">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Cerita Penikmat</span>
+          <h2 class="section-heading">
+            Kesan Pertama yang <em>Bikin Balik Lagi</em>
+          </h2>
+          <p class="section-lead">
+            Beberapa cerita hangat dari pelanggan yang telah menjadikan NUSARA teman makan favorit di rumah.
+          </p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p>
+                “Begitu tutupnya dibuka langsung tercium wangi bawang dan rempahnya. Paling enak ditaruh di atas nasi panas sama telur ceplok, pedasnya pas dan bawangnya beneran garing!”
+              </p>
+            </div>
+            <div class="review-author">
+              <div>
+                <strong>Nadia Rahma</strong>
+                <span>Bandung</span>
+              </div>
+              <span class="review-tag">Paket Duet</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p>
+                “Sudah coba beberapa merek chili oil, tapi NUSARA rasanya paling cocok di lidah Indonesia. Tidak terlalu berminyak, isinya padat, dan tidak bikin enek sama sekali.”
+              </p>
+            </div>
+            <div class="review-author">
+              <div>
+                <strong>Dimas Aditya</strong>
+                <span>Jakarta Selatan</span>
+              </div>
+              <span class="review-tag">Toples 150g</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="review-stars" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p>
+                “Pesan edisi hampers untuk oleh-oleh keluarga. Kemasannya estetik bernuansa Nusantara banget, packing aman sampai luar kota, dan semua di rumah langsung ketagihan!”
+              </p>
+            </div>
+            <div class="review-author">
+              <div>
+                <strong>Sinta Maharani</strong>
+                <span>Surabaya</span>
+              </div>
+              <span class="review-tag">Hampers</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section section--linen" id="faq">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Pertanyaan Umum</span>
+          <h2 class="section-heading">Sebelum Anda <em>Mencoba</em></h2>
+          <p class="section-lead">Jawaban singkat untuk hal-hal yang paling sering ditanyakan pelanggan kami.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Berapa lama NUSARA Crispy Chili Oil tahan disimpan?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                <p>Tahan hingga <strong>3 bulan di suhu ruang</strong> (sejuk dan terhindar dari sinar matahari langsung). Selalu gunakan sendok yang kering dan bersih saat mengambil, lalu tutup rapat kembali agar bawang tetap renyah dan aroma terjaga.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Apakah pedasnya terlalu menyengat?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                <p>Tidak! Level pedas NUSARA berada di titik <strong>sedang-nikmat (balanced)</strong> dengan dominasi aroma rempah dan gurih bawang. Cocok untuk penikmat pedas santai maupun pecinta pedas yang tinggal menambah takaran sesuai selera.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Apakah aman dikirim ke luar kota?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                <p>Sangat aman. Setiap toples kaca dilengkapi segel kedap, dilapisi bubble wrap tebal, dan dikemas dalam dus kraft kokoh sehingga siap dikirim ke seluruh kota di Indonesia.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Apakah bahan yang digunakan halal dan tanpa pengawet?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                <p>Ya, seluruh bahan yang kami gunakan <strong>100% halal</strong>, alami, dan bebas pengawet maupun pewarna buatan. Daya simpan alami berasal dari proses pemasakan minyak yang benar dan pengemasan higienis.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA PENUTUP ==================== -->
+    <section class="cta-band" id="kontak">
+      <div class="hero-batik-overlay batik-pattern-dark" aria-hidden="true"></div>
+      <div class="container cta-band-inner reveal">
+        <img
+          src="assets/images/nusara-logo.png"
+          alt="NUSARA Crispy Chili Oil"
+          class="cta-logo-img"
+          loading="lazy"
+        />
+        <h2 class="section-heading section-heading--light">
+          Siap Menghadirkan <em>Cita Rasa Nusantara</em> di Rumah Anda?
+        </h2>
+        <p class="section-lead section-lead--light" style="margin-inline: auto;">
+          Stok batch mingguan selalu terbatas agar kualitas tetap segar. Pesan langsung melalui WhatsApp atau sapa kami di media sosial.
+        </p>
+        <div class="cta-actions">
+          <a
+            href="#"
+            data-wa-link
+            data-wa-msg="Halo NUSARA! Saya ingin memesan Crispy Chili Oil dan menanyakan stok batch terbaru."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gold"
+          >
+            <svg width="18" height="18" aria-hidden="true"><use href="#icon-wa"></use></svg>
+            Pesan via WhatsApp
+          </a>
+          <a href="#" data-instagram target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+            Instagram
+          </a>
+          <a href="#" data-tiktok target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+            TikTok
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#beranda" class="brand-lockup" aria-label="Beranda NUSARA Crispy Chili Oil">
+            <img
+              src="assets/images/nusara-logo.png"
+              alt="Logo NUSARA Crispy Chili Oil"
+              class="brand-logo-img footer-logo-img"
+              loading="lazy"
+            />
+          </a>
+          <p>
+            Minyak cabai renyah racikan small-batch dengan kehangatan rempah asli Nusantara. Pedas • Renyah • Gurih Alami.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Jelajahi</h4>
+          <ul>
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#cerita">Cerita Dapur</a></li>
+            <li><a href="#saji">Inspirasi Cara Saji</a></li>
+            <li><a href="#produk">Paket &amp; Harga</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Ikuti Kami</h4>
+          <ul>
+            <li><a href="#" data-instagram target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="#" data-tiktok target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li><a href="#" data-marketplace target="_blank" rel="noopener noreferrer">Marketplace</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><span data-city>Yogyakarta, Indonesia</span></li>
+            <li><a href="#" data-email>halo@nusarachili.id</a></li>
+            <li><a href="#" data-wa-link target="_blank" rel="noopener noreferrer">WhatsApp Pemesanan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NUSARA Crispy Chili Oil. Seluruh hak cipta dilindungi.</span>
+        <span>Dibuat dengan bangga di Nusantara ✦</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== ORDER MODAL ==================== -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="orderModalTitle">Formulir Pesan Cepat</h3>
+          <span style="font-size: 0.78rem; color: var(--text-light-muted);">Terhubung langsung ke WhatsApp resmi NUSARA</span>
+        </div>
+        <button type="button" class="modal-close" id="orderModalClose" aria-label="Tutup formulir">×</button>
+      </div>
+      <form class="modal-body" id="orderForm">
+        <div class="field-group">
+          <label for="orderProduct">Pilih Paket</label>
+          <select id="orderProduct" required></select>
+        </div>
+
+        <div class="qty-row">
+          <span style="font-size: 0.9rem; font-weight: 600;">Jumlah Paket</span>
+          <div class="qty-controls">
+            <button type="button" class="qty-btn" id="qtyMinus" aria-label="Kurangi jumlah">−</button>
+            <strong id="qtyValue" style="min-width: 1.6ch; text-align: center;">1</strong>
+            <button type="button" class="qty-btn" id="qtyPlus" aria-label="Tambah jumlah">+</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="buyerName">Nama Anda</label>
+          <input type="text" id="buyerName" placeholder="Contoh: Nadia Rahma" required />
+        </div>
+
+        <div class="field-group">
+          <label for="buyerCity">Kota Tujuan Pengiriman</label>
+          <input type="text" id="buyerCity" placeholder="Contoh: Jakarta Selatan" required />
+        </div>
+
+        <div class="field-group">
+          <label for="buyerNote">Catatan Tambahan (Opsional)</label>
+          <textarea id="buyerNote" rows="2" placeholder="Misal: untuk kado / tulis ucapan selamat..."></textarea>
+        </div>
+
+        <div class="order-summary-total">
+          <span style="font-size: 0.9rem; color: var(--text-muted);">Estimasi Subtotal</span>
+          <strong id="orderTotal">Rp 38.000</strong>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          <svg width="17" height="17" aria-hidden="true"><use href="#icon-wa"></use></svg>
+          Lanjut Kirim ke WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="#"
+    data-wa-link
+    data-wa-msg="Halo NUSARA! Saya mau tanya info produk & stok Crispy Chili Oil."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Chat WhatsApp NUSARA"
+  >
+    <svg width="20" height="20" aria-hidden="true"><use href="#icon-wa"></use></svg>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
