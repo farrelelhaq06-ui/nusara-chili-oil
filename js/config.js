@@ -7,7 +7,7 @@ window.NUSARA_CONFIG = {
   brandName: "NUSARA",
   tagline: "Cita Rasa Nusantara",
   whatsappNumber: "6282277812389", // Nomor WA aktif: 0822-7781-2389 (format internasional tanpa + atau spasi)
-  founderName: "Raka Pratama", // Ganti dengan nama Anda sebagai founder
+  founderName: "Muhammad Farrel E Haq", // Nama founder NUSARA
   founderRole: "Peracik & Pendiri NUSARA",
   city: "Yogyakarta, Indonesia",
   instagramUrl: "https://instagram.com/nusara.chili",
